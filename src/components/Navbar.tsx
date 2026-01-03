@@ -1,7 +1,7 @@
 import LinksDesktop from './LinksDesktop';
 import LinksMobile from './LinksMobile';
 const Navbar = () => {
-  return <nav className='bg-black text-white py-5'>
+  return <nav className='bg-black py-5'>
     <div className='align-element'>
         <LinksMobile/>
         <LinksDesktop/>

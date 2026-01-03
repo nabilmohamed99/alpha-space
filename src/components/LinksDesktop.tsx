@@ -3,7 +3,7 @@ import {links, type Link} from "@/utils/links"
 import { NavLink } from "react-router-dom"
 const LinksDesktop = () => {
   return (
-    <div className=" hidden w-full lg:flex gap-x-[5rem] justify-center itmes-center">
+    <div className=" hidden text-white w-full lg:flex gap-x-[5rem] justify-center itmes-center">
             {links.map(link=> {
                 const {ref,label} = link as Link;
                 return <NavLink
